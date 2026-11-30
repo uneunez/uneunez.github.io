@@ -45,6 +45,10 @@ html {
 body {
   @apply bg-profile-paper text-profile-ink font-profile text-base;
   margin: 0;
+  background-image:
+    linear-gradient(rgb(255 249 248 / 92%), rgb(255 249 248 / 92%)),
+    url("../images/botanical-pattern.svg");
+  background-size: auto, 360px 360px;
   line-height: 1.75;
 }
 
@@ -193,8 +197,7 @@ button:focus-visible {
   position: relative;
   overflow: hidden;
   background:
-    radial-gradient(ellipse at 82% 42%, rgb(248 229 234 / 85%) 0, rgb(248 229 234 / 52%) 27%, transparent 58%),
-    var(--paper);
+    radial-gradient(ellipse at 82% 42%, rgb(248 229 234 / 65%) 0, rgb(248 229 234 / 35%) 27%, transparent 58%);
 }
 
 .hero::after {
@@ -429,7 +432,7 @@ button:focus-visible {
 }
 
 .section-white {
-  @apply bg-white;
+  background: rgb(255 255 255 / 40%);
 }
 
 .section-inner {
@@ -660,7 +663,7 @@ button:focus-visible {
 .contact-section {
   position: relative;
   overflow: hidden;
-  background: #f7e9ec;
+  background: rgb(247 233 236 / 55%);
 }
 
 .contact-inner {

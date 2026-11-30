@@ -12,6 +12,8 @@ GitHub Pages เสิร์ฟ CSS และ JavaScript ที่ build แล�
 
 หากติดตั้ง Node.js ไว้แล้ว สามารถใช้ `npm ci` ตามด้วย `npm run build` แทน Docker ได้ JavaScript ถูก bundle และ minify ด้วย esbuild (ไม่ใช่ webpack) เพื่อให้อ่านยากขึ้นและลดขนาดไฟล์ แต่ไม่ได้ปกป้องข้อมูลหรือซ่อนโค้ดต้นฉบับใน repository สาธารณะ
 
+ลายพื้นหลังเป็นภาพ SVG ที่สร้างใหม่ใน `assets/images/botanical-pattern.svg` โดยปรับความจางผ่าน CSS ใน `src/styles.css`
+
 ## ข้อมูลฉุกเฉินจาก Google Sheets
 
 หน้าเว็บดึงข้อมูลจาก Google Sheet ที่เผยแพร่เป็น CSV โดยใช้คอลัมน์ `key`, `value_th`, `value_en` การแก้ไขข้อมูลในชีตไม่ต้อง build เว็บไซต์ใหม่ แต่อาจใช้เวลาสักครู่กว่าข้อมูลที่เผยแพร่จะอัปเดต ตรวจสอบทั้งสองภาษาและทดสอบลิงก์จริงหลังแก้ไข
