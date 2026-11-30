@@ -1,0 +1,14 @@
+{
+  "name": "uneunez-profile-site",
+  "private": true,
+  "scripts": {
+    "build": "npm run build:css && npm run build:js",
+    "build:css": "tailwindcss -i ./src/styles.css -o ./assets/css/styles.css --minify",
+    "build:js": "esbuild ./src/profile.js --bundle --minify --outfile=./assets/js/profile.min.js"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.13",
+    "esbuild": "^0.28.2",
+    "tailwindcss": "^4.1.13"
+  }
+}

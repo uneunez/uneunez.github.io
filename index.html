@@ -1,1 +1,303 @@
-Hello World
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9f8">
+  <meta name="description" content="เว็บไซต์ประวัติส่วนตัวและผลงานในสไตล์ Pink Elegant" data-description-th="เว็บไซต์ประวัติส่วนตัวและผลงานในสไตล์ Pink Elegant" data-description-en="A personal profile and portfolio in a soft, elegant pink style.">
+  <title>ประวัติส่วนตัว | Personal Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-en="Skip to content">ข้ามไปยังเนื้อหา</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="กลับไปส่วนต้นของหน้า" data-en-aria="Back to top">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span class="brand-copy">
+          <strong>PERSONAL PROFILE</strong>
+          <span data-en="Personal profile">ประวัติส่วนตัว</span>
+        </span>
+      </a>
+      <nav class="site-nav" id="primary-nav" aria-label="เมนูหลัก" data-en-aria="Main navigation">
+        <a href="#about" data-en="About">แนะนำตัว</a>
+        <a href="#education" data-en="Education">การศึกษา</a>
+        <a href="#experience" data-en="Experience">ประสบการณ์</a>
+        <a href="#skills" data-en="Skills & work">ทักษะและผลงาน</a>
+        <a href="#activities" data-en="Activities">กิจกรรม</a>
+        <a href="#documents" data-en="Documents">เอกสาร</a>
+        <a href="#contact" data-en="Contact">ติดต่อ</a>
+      </nav>
+      <button class="language-toggle" type="button" aria-label="Switch language to English" aria-pressed="false">EN</button>
+      <button class="menu-toggle" type="button" aria-label="เปิดเมนูนำทาง" data-en-aria="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="parallax-layer parallax-layer-soft" data-parallax-speed="-0.18" aria-hidden="true"></div>
+      <div class="parallax-layer parallax-layer-ring" data-parallax-speed="0.32" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">MY PROFILE · PERSONAL STORY</p>
+          <h1 id="hero-title"><span class="hero-name" data-en="Full Name" data-sheet-key="display_name">ชื่อ - นามสกุล</span><span data-en="Personal profile">ประวัติส่วนตัว</span></h1>
+          <p class="hero-description" data-en="Welcome to my profile. Explore my background, education, experience, and work to learn more about my professional journey.">
+            ยินดีต้อนรับสู่พื้นที่แนะนำประวัติ การศึกษา ประสบการณ์ และผลงาน
+            เพื่อให้รู้จักตัวตนและเส้นทางการทำงานได้มากยิ่งขึ้น
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#emergency"><span data-en="Emergency information">ข้อมูลฉุกเฉิน</span> <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#contact" data-en="Get in touch">ช่องทางติดต่อ</a>
+          </div>
+        </div>
+        <div class="portrait-wrap parallax-portrait" data-parallax-speed="-0.16">
+          <svg class="portrait" viewBox="0 0 420 480" role="img" aria-labelledby="portrait-title portrait-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="portrait-title" data-en="Profile photo placeholder">พื้นที่สำหรับรูปโปรไฟล์</title>
+            <desc id="portrait-desc" data-en="A simple illustration used as a temporary profile photo placeholder">ภาพประกอบบุคคลแบบเรียบง่าย ใช้แทนรูปโปรไฟล์ชั่วคราว</desc>
+            <defs>
+              <linearGradient id="portrait-bg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#f8e5ea"/>
+                <stop offset="1" stop-color="#e7cbd2"/>
+              </linearGradient>
+              <linearGradient id="portrait-dress" x1="0" y1="0" x2="0.8" y2="1">
+                <stop offset="0" stop-color="#b58a94"/>
+                <stop offset="1" stop-color="#8f6671"/>
+              </linearGradient>
+            </defs>
+            <rect width="420" height="480" fill="url(#portrait-bg)"/>
+            <circle cx="210" cy="208" r="143" fill="#fff9f8" opacity=".34"/>
+            <path d="M81 480c8-82 56-138 129-138s121 56 129 138H81Z" fill="url(#portrait-dress)"/>
+            <path d="M162 317c8 28 24 44 48 44s40-16 48-44l-13-25h-70l-13 25Z" fill="#d9aeb6"/>
+            <ellipse cx="210" cy="203" rx="82" ry="104" fill="#f1cbbd"/>
+            <path d="M128 210c-10-88 27-143 88-143 69 0 102 49 83 145l-18-46c-42 6-84-5-112-30-10 25-24 47-41 74Z" fill="#51454a"/>
+            <path d="M140 183c8-51 33-80 68-87-18 20-29 44-31 70-12 16-23 27-37 37v-20Zm145-36c15 21 21 50 19 84l-17-35c4-18 3-34-2-49Z" fill="#51454a"/>
+            <path d="M175 207h1m68 0h1" stroke="#75545b" stroke-width="6" stroke-linecap="round"/>
+            <path d="M193 252c11 9 23 9 34 0" fill="none" stroke="#b8777d" stroke-width="3" stroke-linecap="round"/>
+            <path d="M177 185c8-5 17-6 25-2m24 0c8-4 17-3 25 2" fill="none" stroke="#51454a" stroke-width="4" stroke-linecap="round"/>
+            <path d="M174 359 210 414l36-55" fill="none" stroke="#fff9f8" stroke-opacity=".8" stroke-width="3"/>
+            <text x="210" y="448" fill="#fff9f8" font-family="Georgia,serif" font-size="12" letter-spacing="3" text-anchor="middle">YOUR PORTRAIT</text>
+          </svg>
+          <div class="portrait-caption">
+            <strong data-en="Full Name" data-sheet-key="display_name">ชื่อ - นามสกุล</strong>
+            <span data-en="Job title / profession">ตำแหน่ง / สาขาอาชีพ</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="emergency" aria-labelledby="emergency-title">
+      <div class="section-inner">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">EMERGENCY INFORMATION</p>
+            <h2 id="emergency-title"><span class="heading-main" data-en="Emergency information">ข้อมูลฉุกเฉิน</span><span data-en="Medical details & contacts">Medical details & contacts</span></h2>
+          </div>
+        </div>
+        <p id="sheet-status" role="status" aria-live="polite">กำลังโหลดข้อมูลฉุกเฉิน…</p>
+        <button id="sheet-retry" class="button sheet-retry" type="button" data-en="Try again" hidden>ลองอีกครั้ง</button>
+        <noscript>ต้องเปิดใช้งาน JavaScript และเชื่อมต่ออินเทอร์เน็ตเพื่อโหลดข้อมูลฉุกเฉิน / JavaScript and an internet connection are required to load emergency information.</noscript>
+        <div id="sheet-details" hidden>
+          <dl class="info-list emergency-list">
+            <div class="info-item"><dt data-en="Full name">ชื่อ - นามสกุล</dt><dd data-sheet-key="display_name"></dd></div>
+            <div class="info-item"><dt data-en="Citizen ID">เลขประจำตัวประชาชน</dt><dd data-sheet-key="citizen_id"></dd></div>
+            <div class="info-item"><dt data-en="Date of birth">วันเกิด</dt><dd data-sheet-key="date_of_birth"></dd></div>
+            <div class="info-item"><dt data-en="Blood type">กรุ๊ปเลือด</dt><dd data-sheet-key="blood_type"></dd></div>
+            <div class="info-item"><dt data-en="Medical conditions">ภาวะสุขภาพ</dt><dd data-sheet-key="medical_conditions"></dd></div>
+            <div class="info-item"><dt data-en="Lactose intolerance">ภาวะไม่ทนต่อแลคโตส</dt><dd data-sheet-key="lactose_intolerance"></dd></div>
+            <div class="info-item"><dt data-en="Formaldehyde allergy">การแพ้ฟอร์มาลดีไฮด์</dt><dd data-sheet-key="formaldehyde_allergy"></dd></div>
+            <div class="info-item"><dt data-en="Emergency contact 1">ผู้ติดต่อฉุกเฉิน 1</dt><dd><span data-sheet-key="ice_1_name"></span> · <span data-sheet-key="ice_1_relationship"></span><br><a class="emergency-phone" data-sheet-key="ice_1_phone"></a></dd></div>
+            <div class="info-item"><dt data-en="Emergency contact 2">ผู้ติดต่อฉุกเฉิน 2</dt><dd><span data-sheet-key="ice_2_name"></span> · <span data-sheet-key="ice_2_relationship"></span><br><a class="emergency-phone" data-sheet-key="ice_2_phone"></a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="about" aria-labelledby="about-title">
+      <div class="section-inner">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">01 · ABOUT ME</p>
+            <h2 id="about-title"><span class="heading-main" data-en="About me">ข้อมูลพื้นฐาน</span><span data-en="Personal introduction">Personal introduction</span></h2>
+          </div>
+          <span class="section-number" aria-hidden="true">01</span>
+        </div>
+        <div class="intro-grid">
+          <div class="intro-note" data-en="“The experiences and moments that have shaped who I am today.”">“เรื่องราวและประสบการณ์ที่หล่อหลอมให้เป็นฉันในวันนี้”</div>
+          <div>
+            <p class="intro-copy" data-en="Write a short introduction about your background, interests, and approach to work so visitors can understand who you are and what you hope to achieve.">
+              เขียนแนะนำตัวสั้น ๆ เกี่ยวกับประวัติ ความสนใจ และแนวทางการทำงาน
+              เพื่อให้ผู้เข้าชมเข้าใจตัวตนและเป้าหมายได้อย่างชัดเจน
+            </p>
+            <dl class="info-list">
+              <div class="info-item"><dt data-en="Full name">ชื่อ - นามสกุล</dt><dd data-en="Not available" data-sheet-key="display_name">ไม่มีข้อมูล</dd></div>
+              <div class="info-item"><dt data-en="Date of birth">วันเกิด</dt><dd data-en="Not available" data-sheet-key="date_of_birth">ไม่มีข้อมูล</dd></div>
+              <div class="info-item"><dt data-en="Current role">ตำแหน่งปัจจุบัน</dt><dd data-en="Add your job title or profession">ระบุตำแหน่งหรือสาขาอาชีพ</dd></div>
+              <div class="info-item"><dt data-en="Location">ที่อยู่</dt><dd data-en="Add your province or region; a full address is not needed">ระบุจังหวัดหรือพื้นที่ (ไม่จำเป็นต้องลงที่อยู่เต็ม)</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section parallax-section" id="education" aria-labelledby="education-title">
+      <div class="parallax-layer parallax-layer-section" data-parallax-speed="0.24" aria-hidden="true"></div>
+      <div class="section-inner">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">02 · EDUCATION</p>
+            <h2 id="education-title"><span class="heading-main" data-en="Education">ประวัติการศึกษา</span><span data-en="Learning journey">Learning journey</span></h2>
+          </div>
+          <span class="section-number" aria-hidden="true">02</span>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date" data-en="Year – Year">ปี พ.ศ. – ปี พ.ศ.</div>
+            <div><h3 data-en="Degree / field of study">ชื่อวุฒิการศึกษา / สาขาวิชา</h3><p data-en="Institution · Add honors or relevant activities, if applicable">ชื่อสถานศึกษา · ระบุเกียรตินิยมหรือกิจกรรมที่เกี่ยวข้อง (ถ้ามี)</p></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date" data-en="Year – Year">ปี พ.ศ. – ปี พ.ศ.</div>
+            <div><h3 data-en="Degree / field of study">ชื่อวุฒิการศึกษา / สาขาวิชา</h3><p data-en="Institution · Add other relevant education">ชื่อสถานศึกษา · เพิ่มข้อมูลการศึกษาอื่นตามความเหมาะสม</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="experience" aria-labelledby="experience-title">
+      <div class="section-inner">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">03 · EXPERIENCE</p>
+            <h2 id="experience-title"><span class="heading-main" data-en="Experience & roles">ประสบการณ์และบทบาท</span><span data-en="Professional experience">Professional experience</span></h2>
+          </div>
+          <span class="section-number" aria-hidden="true">03</span>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date" data-en="Month Year – Present">เดือน ปี – ปัจจุบัน</div>
+            <div><h3 data-en="Job title / role">ตำแหน่งงาน / บทบาทหน้าที่</h3><p data-en="Organization · Briefly describe your responsibilities and key achievements">ชื่อองค์กร · อธิบายความรับผิดชอบและผลงานสำคัญโดยย่อ</p></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date" data-en="Month Year – Month Year">เดือน ปี – เดือน ปี</div>
+            <div><h3 data-en="Job title / role">ตำแหน่งงาน / บทบาทหน้าที่</h3><p data-en="Organization · Add experience relevant to your current goals">ชื่อองค์กร · ระบุประสบการณ์ที่เกี่ยวข้องกับเป้าหมายปัจจุบัน</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section parallax-section" id="skills" aria-labelledby="skills-title">
+      <div class="parallax-layer parallax-layer-section parallax-layer-section-left" data-parallax-speed="0.28" aria-hidden="true"></div>
+      <div class="section-inner">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">04 · SKILLS & WORK</p>
+            <h2 id="skills-title"><span class="heading-main" data-en="Skills & work">ทักษะและผลงาน</span><span data-en="Expertise & selected work">Expertise & selected work</span></h2>
+          </div>
+          <span class="section-number" aria-hidden="true">04</span>
+        </div>
+        <div class="work-grid">
+          <article class="work-card">
+            <span class="card-label">Selected work 01</span>
+            <h3 data-en="Project or work title">ชื่อผลงานหรือโครงการ</h3>
+            <p data-en="Briefly describe the goal, your role, and the outcome">เล่าถึงเป้าหมาย บทบาทของคุณ และผลลัพธ์ที่เกิดขึ้นโดยย่อ</p>
+          </article>
+          <article class="work-card">
+            <span class="card-label">Selected work 02</span>
+            <h3 data-en="Project or work title">ชื่อผลงานหรือโครงการ</h3>
+            <p data-en="Add a link or image for work you want to share publicly">เพิ่มลิงก์หรือภาพประกอบผลงานที่ต้องการเผยแพร่ต่อสาธารณะ</p>
+          </article>
+        </div>
+        <div class="skills" aria-label="ตัวอย่างหมวดหมู่ทักษะ" data-en-aria="Example skill categories">
+          <span class="skill" data-en="Specialist skills">ทักษะเฉพาะทาง</span>
+          <span class="skill" data-en="Languages">ภาษา</span>
+          <span class="skill" data-en="Software & tools">โปรแกรมและเครื่องมือ</span>
+          <span class="skill" data-en="Communication">การสื่อสาร</span>
+          <span class="skill" data-en="Collaboration">การทำงานร่วมกัน</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="activities" aria-labelledby="activities-title">
+      <div class="section-inner">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">05 · ACTIVITIES</p>
+            <h2 id="activities-title"><span class="heading-main" data-en="Activities & achievements">กิจกรรมและความสำเร็จ</span><span data-en="Moments & milestones">Moments & milestones</span></h2>
+          </div>
+          <span class="section-number" aria-hidden="true">05</span>
+        </div>
+        <div class="activity-grid">
+          <article class="activity-card">
+            <span class="card-label" data-en="Year">ปี พ.ศ.</span>
+            <h3 data-en="Activity or award">ชื่อกิจกรรมหรือรางวัล</h3>
+            <p data-en="Describe your role or achievement">บรรยายบทบาทหรือความสำเร็จที่ต้องการบันทึกไว้</p>
+          </article>
+          <article class="activity-card">
+            <span class="card-label" data-en="Year">ปี พ.ศ.</span>
+            <h3 data-en="Activity or award">ชื่อกิจกรรมหรือรางวัล</h3>
+            <p data-en="Add an activity photo with a concise, relevant caption">เพิ่มภาพกิจกรรมพร้อมคำอธิบายที่กระชับและเหมาะสม</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section parallax-section" id="documents" aria-labelledby="documents-title">
+      <div class="parallax-layer parallax-layer-section" data-parallax-speed="0.24" aria-hidden="true"></div>
+      <div class="section-inner">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">06 · DOCUMENTS</p>
+            <h2 id="documents-title"><span class="heading-main" data-en="Public documents">เอกสารที่เผยแพร่ได้</span><span data-en="Documents you choose to share">Public documents</span></h2>
+          </div>
+          <span class="section-number" aria-hidden="true">06</span>
+        </div>
+        <div class="document-box">
+          <div>
+            <strong data-en="Add a document or certificate">เพิ่มเอกสารหรือใบรับรอง</strong>
+            <p data-en="Link to documents you want to share and check access permissions before publishing">วางลิงก์ไปยังเอกสารที่ต้องการเปิดเผย และตรวจสอบสิทธิ์การเข้าถึงก่อนเผยแพร่</p>
+          </div>
+          <svg class="document-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M7 3.75h7l4 4v12.5H7a2 2 0 0 1-2-2v-12.5a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M14 4v4h4M8.5 13h7M8.5 16h7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="parallax-layer parallax-layer-contact" data-parallax-speed="0.28" aria-hidden="true"></div>
+      <div class="section-inner contact-inner">
+        <div class="section-heading">
+          <p class="section-kicker">07 · GET IN TOUCH</p>
+          <h2 id="contact-title"><span class="heading-main" data-en="Contact">ช่องทางติดต่อ</span><span data-en="Let's connect">Let's connect</span></h2>
+        </div>
+        <p class="contact-copy" data-en="Share only the contact methods you are comfortable making public. Replace these examples with your own contact details.">
+          เลือกแสดงเฉพาะช่องทางที่ต้องการเปิดเผยต่อสาธารณะ
+          แล้วแทนที่ข้อความตัวอย่างด้วยข้อมูลติดต่อของคุณ
+        </p>
+        <div class="contact-links">
+          <a href="mailto:your.email@example.com" data-en="Email · your.email@example.com">อีเมล · your.email@example.com</a>
+          <a id="line-link" class="contact-detail">LINE ID · <span data-sheet-key="line_id">กำลังโหลด…</span></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" data-en="LinkedIn · Add profile">LinkedIn · เพิ่มโปรไฟล์</a>
+        </div>
+        <p id="line-link-status" role="status" hidden></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© <span id="current-year">2026</span> <span data-en="Full Name" data-sheet-key="display_name">ชื่อ - นามสกุล</span> · Personal Profile</p>
+      <p class="template-note" data-en="Before publishing, replace the sample text and profile illustration with your own.">ก่อนเผยแพร่ อย่าลืมเปลี่ยนข้อความตัวอย่างและรูปโปรไฟล์</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/profile.min.js" defer></script>
+</body>
+</html>
